@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.robot
+
+# Dependencies and virtual environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local editor / operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test and generated output (keep selected evidence files intentionally)
+.pytest_cache/
+.robot/
